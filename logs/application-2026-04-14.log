@@ -1,0 +1,180 @@
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:17:44"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:17:44"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:17:44"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:17:44"}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:18:18","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 04:18:18","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:18:18","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 04:18:18","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando tamaño de tablas","timestamp":"2026-04-14 04:18:24","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-04-14 04:18:25","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:19:02","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 04:19:02","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:19:02","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 04:19:02","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:19:33","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:20:03","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:20:33","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:21:03","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:21:33","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:22:03","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:22:45","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando tamaño de tablas","timestamp":"2026-04-14 04:22:57","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:24:02","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 04:24:02","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 04:24:02","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:24:02","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-04-14 04:24:05","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando tamaño de tablas","timestamp":"2026-04-14 04:24:06","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:24:17","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 04:24:17","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:24:17","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 04:24:17","user":4}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:24:19"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:24:19"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:24:19"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:24:19"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:25:26"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:25:26"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:25:26"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:25:26"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:45:45"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:45:45"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:45:45"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:45:45"}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:46:04","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 04:46:04","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 04:46:04","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 04:46:04","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-04-14 04:46:24","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando tamaño de tablas","timestamp":"2026-04-14 04:46:39","user":4}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:46:57"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:46:57"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:46:57"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:46:57"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 04:48:12"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 04:48:12"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 04:48:12"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 04:48:12"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:48:19"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:48:19"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:48:19"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:48:19"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:48:21"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 04:48:21"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:48:21"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 04:48:21"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:48:21"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 04:48:21"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:48:21"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 04:48:21"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:48:28"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:48:28"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:48:28"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:48:28"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 04:48:32"}
+{"context":"VentasService","level":"info","message":"Consultando lista de ventas","timestamp":"2026-04-14 04:48:32"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 04:48:32"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 04:48:32"}
+{"context":"VentasService","level":"info","message":"Se encontraron 1 ventas","timestamp":"2026-04-14 04:48:32"}
+{"context":"VentasService","level":"info","message":"Consultando lista de ventas","timestamp":"2026-04-14 04:48:32"}
+{"context":"VentasService","level":"info","message":"Se encontraron 1 ventas","timestamp":"2026-04-14 04:48:32"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 04:48:32"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 04:48:43"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 04:48:43"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 04:48:43"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 04:48:43"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:48:51"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:48:51"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 04:48:51"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 04:48:51"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 04:48:51"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 04:48:51"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 04:48:51"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 04:48:51"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 04:48:53"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 04:48:53"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 04:48:53"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 04:48:53"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 04:48:55"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 04:48:55"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 04:48:55"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 04:48:55"}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 09:16:05","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 09:16:05","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-04-14 09:16:05","user":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-04-14 09:16:05","user":4}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 09:16:22"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 09:16:22"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 09:16:22"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 09:16:22"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 09:16:34"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 09:16:34"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 09:16:34"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 09:16:34"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 09:16:38"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 09:16:38"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 09:16:38"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 09:16:38"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 09:16:38"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-04-14 09:16:38"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 09:16:38"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 09:16:38"}
+{"context":"VentasService","level":"info","message":"Iniciando proceso de registro de venta","timestamp":"2026-04-14 09:20:27"}
+{"context":"VentasService","folio":"VTA-0002","level":"info","message":"Venta registrada exitosamente: VTA-0002 - Total: $1199.97","timestamp":"2026-04-14 09:20:27","total":1199.97}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 09:45:38"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 65 productos","timestamp":"2026-04-14 09:45:38"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 09:45:38"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 65 productos","timestamp":"2026-04-14 09:45:38"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 10:01:34"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 10:01:34"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 10:01:34"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 10:01:34"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 10:02:32"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 10:02:32"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 65 productos","timestamp":"2026-04-14 10:02:32"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 10:02:32"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 10:02:32"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 10:02:32"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 65 productos","timestamp":"2026-04-14 10:02:32"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 10:02:32"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 10:03:49"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 10:03:49"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-04-14 10:03:49"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-04-14 10:03:49"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 10:07:06"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 65 productos","timestamp":"2026-04-14 10:07:06"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 10:07:06"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 65 productos","timestamp":"2026-04-14 10:07:06"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 10:07:28"}
+{"context":"VentasService","level":"info","message":"Consultando lista de ventas","timestamp":"2026-04-14 10:07:28"}
+{"context":"VentasService","level":"info","message":"Se encontraron 2 ventas","timestamp":"2026-04-14 10:07:28"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 10:07:28"}
+{"context":"VentasService","level":"info","message":"Consultando lista de ventas","timestamp":"2026-04-14 10:07:28"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 10:07:28"}
+{"context":"VentasService","level":"info","message":"Se encontraron 2 ventas","timestamp":"2026-04-14 10:07:28"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 10:07:28"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 10:07:34"}
+{"context":"VentasService","level":"info","message":"Consultando lista de ventas","timestamp":"2026-04-14 10:07:34"}
+{"context":"VentasService","level":"info","message":"Se encontraron 2 ventas","timestamp":"2026-04-14 10:07:34"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 10:07:34"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 10:07:35"}
+{"context":"VentasService","level":"info","message":"Consultando lista de ventas","timestamp":"2026-04-14 10:07:35"}
+{"context":"VentasService","level":"info","message":"Se encontraron 2 ventas","timestamp":"2026-04-14 10:07:35"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 10:07:35"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 10:07:40"}
+{"context":"VentasService","level":"info","message":"Consultando lista de ventas","timestamp":"2026-04-14 10:07:40"}
+{"context":"VentasService","level":"info","message":"Se encontraron 2 ventas","timestamp":"2026-04-14 10:07:40"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 10:07:40"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-04-14 10:07:41"}
+{"context":"VentasService","level":"info","message":"Consultando lista de ventas","timestamp":"2026-04-14 10:07:41"}
+{"context":"VentasService","level":"info","message":"Se encontraron 2 ventas","timestamp":"2026-04-14 10:07:41"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-04-14 10:07:41"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 11:10:08"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 65 productos","timestamp":"2026-04-14 11:10:08"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 11:10:08"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 65 productos","timestamp":"2026-04-14 11:10:08"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 12:16:20"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 65 productos","timestamp":"2026-04-14 12:16:20"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-04-14 12:16:20"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 65 productos","timestamp":"2026-04-14 12:16:20"}

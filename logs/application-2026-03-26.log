@@ -1,0 +1,83 @@
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-03-26 12:27:01"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-03-26 12:27:01"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-03-26 12:27:01"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-03-26 12:27:01"}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 12:27:32","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 12:27:32","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 12:27:33","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 12:27:33","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-03-26 12:27:45","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando tamaño de tablas","timestamp":"2026-03-26 12:28:22","userId":4}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-03-26 12:29:03"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-03-26 12:29:03"}
+{"context":"ClientesService","level":"info","message":"Calculando estadísticas de clientes","timestamp":"2026-03-26 12:29:03"}
+{"context":"ClientesService","level":"info","message":"Estadísticas de clientes calculadas exitosamente","timestamp":"2026-03-26 12:29:03"}
+{"context":"ClientesService","level":"info","message":"Consultando lista de clientes","timestamp":"2026-03-26 12:29:03"}
+{"context":"ClientesService","level":"info","message":"Se encontraron 3 clientes","timestamp":"2026-03-26 12:29:03"}
+{"context":"ClientesService","level":"info","message":"Calculando estadísticas de clientes","timestamp":"2026-03-26 12:29:03"}
+{"context":"ClientesService","level":"info","message":"Estadísticas de clientes calculadas exitosamente","timestamp":"2026-03-26 12:29:03"}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 12:29:27","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 12:29:27","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 12:29:27","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 12:29:27","userId":4}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-03-26 12:29:31"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-03-26 12:29:31"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-03-26 12:29:31"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-03-26 12:29:31"}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 12:29:40","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 12:29:40","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 12:29:40","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 12:29:40","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-03-26 12:30:53","userId":4}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-03-26 13:41:24"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-03-26 13:41:24"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-03-26 13:41:24"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-03-26 13:41:24"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-03-26 13:42:10"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-03-26 13:42:10"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-03-26 13:42:10"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-03-26 13:42:10"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-03-26 13:42:13"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-03-26 13:42:13"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-03-26 13:42:13"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-03-26 13:42:13"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-03-26 13:46:16"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-03-26 13:46:16"}
+{"context":"ProductosService","level":"info","message":"Consultando todos los productos","timestamp":"2026-03-26 13:46:16"}
+{"context":"ProductosService","level":"info","message":"Se encontraron 47 productos","timestamp":"2026-03-26 13:46:16"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-03-26 13:46:25"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-03-26 13:46:25"}
+{"context":"VentasService","level":"info","message":"Calculando estadísticas de ventas","timestamp":"2026-03-26 13:46:25"}
+{"context":"VentasService","level":"info","message":"Estadísticas de ventas calculadas exitosamente","timestamp":"2026-03-26 13:46:25"}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 13:46:59","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 13:46:59","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 13:46:59","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 13:46:59","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando tamaño de tablas","timestamp":"2026-03-26 13:47:09","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-03-26 13:47:16","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-03-26 13:51:12","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 13:59:38","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 13:59:38","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 13:59:38","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 13:59:38","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-03-26 13:59:43","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 14:00:17","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 14:00:17","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 14:00:17","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 14:00:17","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-03-26 14:00:19","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 14:02:32","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 14:02:32","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 14:02:32","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 14:02:32","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-03-26 14:02:38","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 14:04:02","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 14:04:02","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 14:04:02","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 14:04:02","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-03-26 14:04:04","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 14:12:15","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 14:12:15","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando métricas de negocio","timestamp":"2026-03-26 14:12:15","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando estado de la base de datos","timestamp":"2026-03-26 14:12:15","userId":4}
+{"context":"DBMonitorService","level":"info","message":"Consultando procesos activos","timestamp":"2026-03-26 14:12:17","userId":4}
